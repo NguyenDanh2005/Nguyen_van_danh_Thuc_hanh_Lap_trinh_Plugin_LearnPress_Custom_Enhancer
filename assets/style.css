@@ -1,0 +1,16 @@
+.lpce-notice-bar {
+    background: orange;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.learn-press-course .button-enroll-course {
+    background: green !important;
+    color: white !important;
+}
+
+.learn-press-course .button-finish-course {
+    background: orange !important;
+    color: white !important;
+}
